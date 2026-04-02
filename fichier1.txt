@@ -1,0 +1,9 @@
+
+Ticket:1 | Nom:warda t | Age:15 | Sexe:F
+Ticket:2 | Nom:waarda tigrine | Age:15 | Sexe:F
+Ticket:3 | Nom:yasmine arab | Age:18 | Sexe:F
+Ticket:4 | Nom:khaoua youcef | Age:18 | Sexe:M
+Ticket:5 | Nom:yacine a | Age:18 | Sexe:M
+Ticket:6 | Nom:ghiles | Age:18 | Sexe:M
+Ticket:7 | Nom:waardaa | Age:18 | Sexe:F
+Ticket:8 | Nom:haha | Age:15 | Sexe:M
